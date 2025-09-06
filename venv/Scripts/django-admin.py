@@ -1,4 +1,4 @@
-#!C:\Users\Lenovo\workshop_booking\venv\Scripts\python.exe
+#!C:\Users\Public\Downloads\workshop_booking_ui_improvement\venv\Scripts\python.exe
 from django.core import management
 
 if __name__ == "__main__":
